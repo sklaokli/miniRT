@@ -1,5 +1,7 @@
 # 🌌 miniRT — A Simple Ray Tracer
 
+![miniRT rendered scene (garden.rt)](assets/preview.png)
+
 This project is a minimal ray tracer that renders 3D scenes described in a `.rt` file.
 It is built step by step, introducing key concepts in computer graphics such as vectors, rays, intersections, lighting, and shading.
 
